@@ -1,0 +1,228 @@
+.header {
+  height: 75px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: white;
+  border-bottom: 1px solid rgb(240, 240, 240);
+  z-index: 100;
+}
+
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 100%;
+}
+
+.left-section {
+  display: flex;
+  align-items: center;
+}
+
+.left-section {
+  gap: 12px;
+  padding-left: 20px;
+}
+
+.logo-image {
+  height: 50px;
+  margin-left: 24px;
+  width: 55px;
+  margin-right: 40px;
+
+
+}
+
+.logo-text {
+  margin-left: 10px;
+  font-weight: 600;
+  color: #222;
+}
+
+.right-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-right: 20px;
+  margin-left: auto;
+  padding-left: 0;
+  flex-shrink: 0;
+}
+
+/* Hide hamburger by default */
+/* Hide hamburger by default */
+/* Hide hamburger by default */
+.hamburger {
+  display: none !important;
+  cursor: pointer;
+  font-size: 28px;
+  padding: 10px 20px;
+  border: none;
+  background: none;
+  margin-right: 10px;
+  color: #333;
+}
+
+
+
+/* Mobile Navigation - Enhanced Responsive Design */
+@media (max-width: 768px) {
+  .nav {
+    padding: 0 15px;
+  }
+
+  .right-section {
+    display: none;
+    position: fixed;
+    top: 75px;
+    right: 0;
+    width: 200px;
+    flex-direction: column;
+    background-color: white;
+    box-shadow: -4px 8px 20px rgba(0, 0, 0, 0.15);
+    padding: 0;
+    margin: 0;
+    z-index: 1000;
+    border-radius: 0 0 0 12px;
+    transform: translateX(100%);
+    transition: transform 0.3s ease-in-out;
+  }
+
+  .right-section.active {
+    display: flex;
+    transform: translateX(0);
+  }
+
+  .right-section.active a {
+    display: block;
+    padding: 12px 20px;
+    width: 100%;
+    text-align: center;
+    border-bottom: 1px solid #f0f0f0;
+    box-sizing: border-box;
+    font-size: 16px;
+    transition: all 0.3s ease;
+  }
+
+
+
+  .right-section a:last-child {
+    border-bottom: none;
+  }
+
+  .right-section a:hover {
+    background-color: #f8f9fa;
+    padding-left: 32px;
+  }
+
+  .hamburger {
+    display: block !important;
+    font-size: 24px;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+  }
+
+  .hamburger:hover {
+    background-color: #f0f0f0;
+  }
+
+  /* Adjust logo section for mobile */
+  .left-section {
+    flex-grow: 1;
+  }
+
+  .logo-image {
+    margin-left: 5px;
+    margin-right: 15px;
+    height: 45px;
+    width: 50px;
+  }
+
+  .logo-text {
+    font-size: 18px;
+  }
+
+  /* Active state in mobile menu */
+  .right-section a.active {
+    background-color: rgb(153, 41, 251);
+    color: white;
+    padding-left: 0;
+  }
+
+}
+
+@media (max-width: 480px) {
+  .nav {
+    padding: 0 10px;
+  }
+
+  .logo-text {
+    font-size: 16px;
+  }
+
+  .logo-image {
+    height: 40px;
+    width: 45px;
+    margin-right: 10px;
+  }
+
+  .right-section {
+    width: 180px;
+  }
+
+  .right-section a {
+    padding: 16px 20px;
+    font-size: 15px;
+  }
+}
+
+.home-button,
+.about-button,
+.projects-button,
+.process-button,
+.contact-button {
+  background: none;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 10px 15px;
+  transition: background-color 0.3s, color 0.3s;
+  border-radius: 5px;
+  color: inherit;
+  text-decoration: none;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 600;
+}
+
+.home-button:hover,
+.about-button:hover,
+.projects-button:hover,
+.process-button:hover,
+.contact-button:hover {
+  background-color: lightgrey;
+  color: rgb(153, 41, 251);
+  transition: 0.3s;
+}
+
+/* Active nav link state (when a nav button is clicked) */
+.home-button.active,
+.about-button.active,
+.projects-button.active,
+.process-button.active,
+.contact-button.active {
+  background: rgb(153, 41, 251);
+  color: white;
+  box-shadow: inset 0 0 0 1px rgba(153, 41, 251, 0.06);
+}
+
+body {
+  margin-top: 75px;
+}

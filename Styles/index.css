@@ -1,0 +1,224 @@
+/* Layout for the home / hero section */
+
+#home {
+  display: flex;
+  align-items: center;
+  /* vertically center the left text with the image */
+  justify-content: space-between;
+  gap: 40px;
+  padding: 60px 80px;
+  box-sizing: border-box;
+  min-height: calc(100vh - 75px);
+  background: linear-gradient(180deg, #fff8f3 0%, #f6eefc 55%, #eef5ff 100%);
+}
+
+
+
+/* Left column (text) */
+.left-side-page {
+  flex: 1 1 60%;
+  max-width: 62%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  /* vertical centering inside the column */
+  gap: 18px;
+  margin: 0;
+  padding: 0;
+}
+
+.myself-hello,
+.myself-name {
+  font-size: 60px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 700;
+  color: #333;
+  margin: 0;
+  line-height: 1.02;
+}
+
+.one-liner {
+  font-family: var(--default-font-family, ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji');
+  line-height: 1.8;
+  color: #444;
+  margin: 8px 0 0 0;
+  max-width: 75%;
+}
+
+/* CTA styled as inline block so it doesn't force full-width */
+.mail-button {
+  display: inline-block;
+  padding: 12px 16px;
+  border-radius: 8px;
+  background: rgb(153, 41, 251);
+  color: #fff;
+  font-weight: 700;
+  font-size: 14px;
+  text-decoration: none;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+  transform: translateZ(0) scale(1);
+}
+
+.mail-button:hover,
+.mail-button:focus {
+  transform: scale(1.08);
+  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.14);
+}
+
+/* Right column: image card */
+.image-section {
+  flex: 0 0 36%;
+  max-width: 420px;
+}
+
+.image-card {
+  background: linear-gradient(180deg, #ffffff 0%, #fbf8ff 100%);
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.06);
+}
+
+.profile-photo {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0;
+  border-radius: 10px;
+}
+
+/* Enhanced Mobile Responsive Design */
+@media (max-width: 1024px) {
+  #home {
+    padding: 100px 40px 50px;
+    /* Added top padding for fixed header */
+    gap: 30px;
+    min-height: auto;
+    /* Allow content to dictate height on smaller screens */
+  }
+
+  .myself-hello,
+  .myself-name {
+    font-size: 50px;
+  }
+
+  .one-liner {
+    max-width: 85%;
+  }
+}
+
+@media (max-width: 900px) {
+  #home {
+    flex-direction: column-reverse;
+    /* Image on top */
+    padding: 100px 30px 40px;
+    gap: 32px;
+    text-align: center;
+  }
+
+  .left-side-page,
+  .image-section {
+    max-width: 100%;
+    flex: 1 1 100%;
+  }
+
+  .image-section {
+    margin-top: 12px;
+    /* order: -1; Removed as we use column-reverse */
+  }
+
+  .myself-hello,
+  .myself-name {
+    font-size: 48px;
+  }
+
+  .one-liner {
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .mail-button {
+    display: inline-flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    text-align: center !important;
+    margin: 0 auto !important;
+  }
+}
+
+@media (max-width: 768px) {
+  #home {
+    padding: 30px 20px;
+    gap: 28px;
+    min-height: calc(100vh - 75px);
+  }
+
+  .myself-hello,
+  .myself-name {
+    font-size: 42px;
+    line-height: 1.1;
+  }
+
+  .one-liner {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  .image-card {
+    padding: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  #home {
+    padding: 25px 15px;
+    gap: 24px;
+  }
+
+  .myself-hello,
+  .myself-name {
+    font-size: 36px;
+    line-height: 1.05;
+  }
+
+  .one-liner {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  .mail-button {
+    font-size: 14px;
+    padding: 10px 24px !important;
+    width: auto !important;
+    min-width: 140px;
+    /* Ensure minimum width */
+    text-align: center !important;
+    display: flex !important;
+    /* Use flex for perfect centering */
+    justify-content: center !important;
+    align-items: center !important;
+    margin: 0 auto !important;
+    /* Center the button itself */
+    background: rgb(153, 41, 251);
+  }
+
+  .image-card {
+    padding: 12px;
+  }
+}
+
+@media (max-width: 360px) {
+
+  .myself-hello,
+  .myself-name {
+    font-size: 32px;
+  }
+
+  .one-liner {
+    font-size: 14px;
+  }
+
+  .mail-button {
+    font-size: 13px;
+    padding: 6px 12px;
+  }
+}

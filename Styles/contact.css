@@ -1,0 +1,226 @@
+#contact {
+  background: linear-gradient(180deg, #fff8f3 0%, #f6eefc 55%, #eef5ff 100%);
+  margin: 0;
+  padding: 0;
+}
+
+.contact-heading {
+  font-size: 46px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 700;
+  color: #333;
+  padding-top: 200px;
+  padding-left: 7px;
+  line-height: 1.00;
+  margin-left: 100px;
+  padding-bottom: 18px;
+  margin-bottom: 0px;
+  text-align: center;
+  padding-left: 0;
+  margin-left: 0;
+}
+
+.contact-description {
+  font-family: var(--default-font-family, ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji');
+  line-height: 1.8;
+  color: #444;
+  margin: 8px 0 0 0;
+  max-width: 45%;
+  padding-left: 7px;
+  margin-left: 100px;
+  padding-bottom: 100px;
+  margin-top: 0;
+  text-align: center;
+  padding-left: 0;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 600px;
+}
+
+/* Social icons row under the contact description */
+.conatct-card {
+  padding-left: 0;
+  padding-bottom: 80px;
+  display: flex;
+  justify-content: center;
+}
+
+.social-row {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  margin-top: 18px;
+}
+
+.social-icon {
+  width: 60px;
+  height: 60px;
+  display: inline-grid;
+  place-items: center;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(16, 24, 40, 0.06);
+  transition: transform 180ms ease, box-shadow 180ms ease;
+  overflow: hidden;
+}
+
+.social-icon img {
+  width: 34px;
+  height: 34px;
+  object-fit: cover
+}
+
+/* bump icon and card on hover */
+.social-icon:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(16, 24, 40, 0.09)
+}
+
+/* email link gets a slightly stronger lift */
+.social-icon.email-link:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 22px 48px rgba(16, 24, 40, 0.12)
+}
+
+/* Enhanced Mobile Responsive Design for Contact Section */
+@media (max-width: 1024px) {
+  .contact-heading {
+    font-size: 42px;
+    margin-left: 80px;
+  }
+
+  .contact-description {
+    max-width: 50%;
+    margin-left: 80px;
+  }
+
+  .conatct-card {
+    padding-left: 80px;
+  }
+}
+
+@media (max-width: 900px) {
+  .contact-heading {
+    font-size: 38px;
+    margin-left: 0;
+    text-align: center;
+    padding-left: 0;
+  }
+
+  .contact-description {
+    max-width: 100%;
+    margin-left: 0;
+    text-align: center;
+    padding-left: 0;
+  }
+
+  .conatct-card {
+    padding-left: 0;
+    text-align: center;
+  }
+
+  .social-row {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .contact-heading {
+    font-size: 34px;
+    padding-top: 150px;
+    line-height: 1.1;
+  }
+
+  .contact-description {
+    font-size: 16px;
+    line-height: 1.6;
+    padding-bottom: 80px;
+  }
+
+  .social-row {
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .social-icon {
+    width: 55px;
+    height: 55px;
+  }
+
+  .social-icon img {
+    width: 30px;
+    height: 30px;
+  }
+}
+
+@media (max-width: 700px) {
+  .contact-description {
+    max-width: 100%;
+    margin-left: 0;
+    padding-left: 0;
+  }
+
+  .conatct-card {
+    padding-left: 0;
+  }
+
+  .social-row {
+    gap: 10px;
+  }
+
+  .social-icon {
+    width: 52px;
+    height: 52px;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-heading {
+    font-size: 28px;
+    padding-top: 120px;
+    line-height: 1.05;
+  }
+
+  .contact-description {
+    font-size: 15px;
+    line-height: 1.5;
+    padding-bottom: 60px;
+  }
+
+  .social-row {
+    gap: 8px;
+  }
+
+  .social-icon {
+    width: 48px;
+    height: 48px;
+  }
+
+  .social-icon img {
+    width: 28px;
+    height: 28px;
+  }
+}
+
+@media (max-width: 360px) {
+  .contact-heading {
+    font-size: 24px;
+    padding-top: 100px;
+  }
+
+  .contact-description {
+    font-size: 14px;
+    padding-bottom: 50px;
+  }
+
+  .social-icon {
+    width: 44px;
+    height: 44px;
+  }
+
+  .social-icon img {
+    width: 26px;
+    height: 26px;
+  }
+}

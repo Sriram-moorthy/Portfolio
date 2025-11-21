@@ -1,0 +1,315 @@
+#about {
+  margin-top: 75;
+  margin: 50px;
+  background: linear-gradient(180deg, #ffffff 0%, #fbf8ff 100%);
+  border-radius: 16px;
+  padding: 50px;
+  /* subtle outer shadow to lift the about section from the page */
+  box-shadow: 0 8px 24px rgba(16, 24, 40, 0.06);
+  transition: box-shadow 220ms ease, transform 180ms ease;
+  display: flex;
+  align-items: center;
+  /* vertically center the left text with the image */
+  justify-content: space-between;
+  gap: 40px;
+  padding: 60px 80px;
+  box-sizing: border-box;
+  min-height: calc(100vh - 75px);
+  background: linear-gradient(180deg, #fff8f3 0%, #f6eefc 55%, #eef5ff 100%);
+}
+
+
+.left-side-about {
+  flex: 0 0 36%;
+  max-width: 420px;
+}
+
+.right-side-about {
+  flex: 1 1 60%;
+  max-width: 62%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  /* vertical centering inside the column */
+  gap: 18px;
+  margin: 0;
+  padding: 0;
+}
+
+.about-heading {
+  font-size: 36px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 700;
+  color: #333;
+  margin-top: 0;
+  line-height: 1.00;
+  padding-left: 100px;
+  padding-bottom: 10px;
+  margin-bottom: 0px;
+
+
+}
+
+.about-para {
+  font-family: var(--default-font-family, ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji');
+  line-height: 1.8;
+  color: #444;
+  margin: 8px 0 0 0;
+  max-width: 75%;
+  padding-left: 100px;
+  padding-bottom: 0px;
+  margin-top: 0;
+}
+
+.about-text {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.achievements {
+  /* make the card wider and less tall: smaller outside margins, controlled max-width */
+  margin: 20px 24px;
+  margin-left: 85px;
+  margin-right: 24px;
+  max-width: 520px;
+  background: linear-gradient(180deg, #ffffff 0%, #fbf8ff 100%);
+  border-radius: 16px;
+  padding: 18px 20px;
+  /* subtle, slightly softer shadow for the key highlights card */
+  box-shadow: 0 6px 18px rgba(16, 24, 40, 0.06);
+  transition: box-shadow 220ms ease, transform 180ms ease;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-self: flex-start;
+
+
+
+}
+
+.achievements-heading {
+  font-size: 26px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 700;
+  color: #333;
+  margin: 0;
+  padding: 4px 8px;
+}
+
+
+
+
+.achievements-list {
+  font-family: var(--default-font-family, ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji');
+  /* stacked list with modest spacing between items */
+  line-height: 1.6;
+  margin: 0;
+  padding: 8px 12px 0 18px;
+  display: block;
+}
+
+.achievements-list li {
+  margin-bottom: 8px;
+}
+
+.ach-proj {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.proj-res {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  margin-left: 85px;
+}
+
+/* Ensure buttons inside about section match the mail-button style but with smaller padding */
+.proj-res .mail-button {
+  padding: 10px 20px !important;
+  font-size: 14px;
+  border-radius: 8px;
+  width: 200px !important;
+  /* Fixed width for uniformity */
+  text-align: center !important;
+  display: flex !important;
+  /* Use flex for centering */
+  justify-content: center !important;
+  align-items: center !important;
+  margin: 5px 0 !important;
+}
+
+/* Enhanced Mobile Responsive Design for About Section */
+@media (max-width: 1024px) {
+  #about {
+    padding: 100px 40px 50px;
+    gap: 35px;
+  }
+
+  .about-heading {
+    font-size: 32px;
+    padding-left: 80px;
+  }
+
+  .about-para {
+    padding-left: 80px;
+  }
+
+  .achievements {
+    margin-left: 70px;
+  }
+}
+
+@media (max-width: 900px) {
+  #about {
+    flex-direction: column;
+    padding: 80px 30px 40px;
+    gap: 32px;
+    text-align: center;
+  }
+
+  .left-side-about,
+  .right-side-about {
+    max-width: 100%;
+    flex: 1 1 100%;
+  }
+
+  .left-side-about {
+    order: -1;
+    /* Show image first on mobile */
+    margin-bottom: 20px;
+  }
+
+  .about-heading {
+    font-size: 30px;
+    padding-left: 0;
+    text-align: center;
+  }
+
+  .about-para {
+    padding-left: 0;
+    text-align: center;
+    max-width: 100%;
+  }
+
+  .achievements {
+    max-width: 100%;
+    margin: 20px 0;
+    margin-left: 0;
+    margin-right: 0;
+    align-self: center;
+  }
+
+  .ach-proj {
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+  }
+
+  .proj-res {
+    flex-direction: column;
+    gap: 12px;
+    width: auto;
+    margin-left: 0;
+    align-items: center;
+    align-self: center;
+  }
+
+  .proj-res .mail-button {
+    width: 100%;
+    max-width: 200px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 768px) {
+  #about {
+    padding: 30px 20px;
+    gap: 28px;
+    margin: 20px;
+  }
+
+  .about-heading {
+    font-size: 28px;
+    line-height: 1.1;
+  }
+
+  .about-para {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  .achievements {
+    padding: 16px 18px;
+  }
+
+  .achievements-heading {
+    font-size: 24px;
+  }
+
+  .achievements-list {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  #about {
+    padding: 25px 15px;
+    gap: 24px;
+    margin: 15px;
+  }
+
+  .about-heading {
+    font-size: 24px;
+    line-height: 1.05;
+  }
+
+  .about-para {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  .achievements {
+    padding: 14px 16px;
+    margin: 15px 0;
+  }
+
+  .achievements-heading {
+    font-size: 20px;
+  }
+
+  .achievements-list {
+    font-size: 14px;
+    padding: 6px 10px 0 14px;
+  }
+
+  .achievements-list li {
+    margin-bottom: 6px;
+  }
+
+  .proj-res .mail-button {
+    font-size: 13px;
+    padding: 6px 12px;
+  }
+}
+
+@media (max-width: 360px) {
+  .about-heading {
+    font-size: 22px;
+  }
+
+  .about-para {
+    font-size: 14px;
+  }
+
+  .achievements-heading {
+    font-size: 18px;
+  }
+
+  .achievements-list {
+    font-size: 13px;
+  }
+}
